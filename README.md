@@ -47,7 +47,7 @@ The objective was to transform raw sales transactions into actionable business i
 
 ## Dashboard Preview
 
-![Dashboard](Images/dashboard.png)
+<img src="Dashboard.png" width="100%">
 
 ---
 
